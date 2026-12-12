@@ -14,7 +14,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=AbdallahThyab1&style=flat-square&color=134E4A&label=PROFILE+VIEWS"/>
 <img src="https://img.shields.io/github/followers/AbdallahThyab1?style=flat-square&color=134E4A&label=FOLLOWERS&logo=github"/>
 <img src="https://img.shields.io/github/stars/AbdallahThyab1?style=flat-square&color=6366F1&label=STARS&logo=github"/>
 
