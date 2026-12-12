@@ -145,10 +145,6 @@ A relational database system for modeling and managing students, teachers, class
 
 <img width="90%" src="https://streak-stats.demolab.com?user=AbdallahThyab1&theme=github-dark-blue&hide_border=true&background=0D1117&ring=95EFCB&fire=95EFCB&currStreakLabel=95EFCB" alt="GitHub Streak"/>
 
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdallahThyab1&bg_color=0D1117&color=95EFCB&line=6366F1&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Graph"/>
-
 </div>
 
 ---
